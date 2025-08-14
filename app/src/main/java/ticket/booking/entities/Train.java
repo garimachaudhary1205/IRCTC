@@ -16,7 +16,7 @@ import java.util.Map;
 @JsonNaming(PropertyNamingStrategy.SnakeCaseStrategy.class)
 @Builder
 public class Train {
-
+    private String name;
     private String trainId;
 
     private String trainNo;
